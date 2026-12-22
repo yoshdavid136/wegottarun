@@ -1,0 +1,31 @@
+{
+  "name": "wegottarun-frontend",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "dependencies": {
+    "@shopify/flash-list": "^2.3.2",
+    "@tanstack/react-query": "^5.101.2",
+    "expo": "~57.0.6",
+    "expo-auth-session": "~57.0.3",
+    "expo-dev-client": "~57.0.6",
+    "expo-location": "~57.0.4",
+    "expo-router": "~57.0.6",
+    "expo-secure-store": "~57.0.1",
+    "expo-status-bar": "~57.0.1",
+    "expo-task-manager": "~57.0.4",
+    "expo-web-browser": "~57.0.1",
+    "react": "19.2.3",
+    "react-native": "0.86.0",
+    "react-native-gesture-handler": "~2.32.0",
+    "react-native-maps": "1.27.2",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-screens": "4.25.2"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "private": true
+}
